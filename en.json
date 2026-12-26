@@ -1,0 +1,301 @@
+{
+"ui": {
+"eyebrow": "The 16-Archetype Relationship Blueprint",
+"title": "A Gentle Mirror for the Two of You",
+"subtitle": "Enter your personality types and reflect on 48 thoughtful statements together. You will receive a warm, personalized portrait of your chemistry, your hidden tension points, and everyday words that bring you closer.",
+"p1NameLabel": "Partner A — First Name",
+"p1TypeLabel": "Partner A — 16-Type",
+"p2NameLabel": "Partner B — First Name",
+"p2TypeLabel": "Partner B — 16-Type",
+"defaultP1": "Partner A",
+"defaultP2": "Partner B",
+"startBtn": "Begin Your 48-Question Reflection",
+"stagePrefix": "Chapter",
+"tapHint": "Choose what feels truest right now",
+"prevBtn": "← Previous",
+"scale": [
+"Rarely true for us",
+"Occasionally true",
+"Somewhere in the middle",
+"Often true for us",
+"Deeply true for us"
+],
+"overallScoreLabel": "Current Harmony Index",
+"chemEyebrow": "Your Natural Rhythm",
+"chemTitle": "How Your Two Minds Meet",
+"careEyebrow": "Where Your Connection Invites Gentle Care",
+"careTitle": "Two Soft Spots Worth Tending Together",
+"careIntro": "Every lasting relationship has places where two different nervous systems bump into each other. Based on your reflections, these two areas aren't flaws—they are simply where a little extra tenderness will make the biggest difference.",
+"exampleLabel": "A Real-Life Moment",
+"avoidLabel": "What often adds tension",
+"tryLabel": "A gentler way to say it",
+"ritualEyebrow": "Small Shifts, Lasting Warmth",
+"ritualTitle": "Three Gentle Rituals for This Week",
+"printBtn": "Save / Print Full Blueprint (PDF)",
+"shareBtn": "Download Shareable Card",
+"disclaimer": "This blueprint is designed as a warm self-reflection and communication companion for couples. It is not a substitute for licensed clinical counseling or couples therapy."
+},
+"questions": [
+{ "dim": "safety", "rev": false, "text": "When I share a quiet fear or insecurity, I feel met with warmth rather than judgment." },
+{ "dim": "safety", "rev": false, "text": "When I am hurting, my partner pauses to sit with my feelings before rushing to fix the problem." },
+{ "dim": "safety", "rev": true, "text": "I sometimes swallow my honest thoughts to keep the peace or avoid disappointing my partner." },
+{ "dim": "safety", "rev": false, "text": "We can speak gently about what feels tender between us without either of us putting up walls." },
+{ "dim": "safety", "rev": true, "text": "There are moments when I feel quietly alone, even while we are sitting in the same room." },
+{ "dim": "safety", "rev": false, "text": "My partner notices the subtle shifts in my mood and checks in with genuine curiosity." },
+{ "dim": "safety", "rev": true, "text": "When I bring up something close to my heart, I occasionally feel like my emotions are brushed aside." },
+{ "dim": "safety", "rev": true, "text": "Around certain sensitive subjects, I catch myself editing my words as if walking on eggshells." },
+
+{ "dim": "conflict", "rev": false, "text": "Even when our voices carry frustration, we protect each other from harsh labels or old scorekeeping." },
+{ "dim": "conflict", "rev": true, "text": "When tension rises, one of us tends to retreat into silence while the other urgently pushes to talk it out." },
+{ "dim": "conflict", "rev": false, "text": "After a rough patch, we find our way back to a sincere apology and warmth without letting pride linger." },
+{ "dim": "conflict", "rev": true, "text": "Small misunderstandings between us sometimes gather momentum and turn into much heavier storms." },
+{ "dim": "conflict", "rev": false, "text": "Most of our disagreements leave us knowing each other a little better, not simply drained." },
+{ "dim": "conflict", "rev": true, "text": "We have one or two familiar arguments that seem to circle back without ever truly healing." },
+{ "dim": "conflict", "rev": false, "text": "When a conversation grows heated, one of us is usually able to soften the pace before words cut too deep." },
+{ "dim": "conflict", "rev": true, "text": "After we disagree, a cool distance or quiet tension tends to linger between us for days." },
+
+{ "dim": "intimacy", "rev": false, "text": "We have found a graceful balance between closeness together and breathing room on our own." },
+{ "dim": "intimacy", "rev": true, "text": "When one of us asks for quiet solo time, the other sometimes wonders if they are being pushed away." },
+{ "dim": "intimacy", "rev": false, "text": "I feel genuinely cherished, desired, and physically close to my partner." },
+{ "dim": "intimacy", "rev": true, "text": "Our different appetites for socializing versus staying home quietly create friction between us." },
+{ "dim": "intimacy", "rev": false, "text": "We carve out unhurried time just for each other, rather than only coexisting beside screens and chores." },
+{ "dim": "intimacy", "rev": true, "text": "At times, one of us feels slightly crowded while the other feels quietly hungry for more closeness." },
+{ "dim": "intimacy", "rev": false, "text": "Small everyday gestures—a passing touch, a kind note, a warm glance—still flow naturally between us." },
+{ "dim": "intimacy", "rev": true, "text": "I occasionally feel like I am carrying most of the effort to keep romance and spark alive." },
+
+{ "dim": "rhythm", "rev": false, "text": "The invisible mental load and everyday responsibilities between us feel fair and thoughtfully shared." },
+{ "dim": "rhythm", "rev": true, "text": "Our contrasting styles—loving a clear plan versus flowing with the moment—often spark avoidable stress." },
+{ "dim": "rhythm", "rev": false, "text": "When one of us is stretched thin by life, the other naturally steps in to lighten the load." },
+{ "dim": "rhythm", "rev": true, "text": "The quiet friction of daily habits—how chores or routines should be done—sometimes builds tension." },
+{ "dim": "rhythm", "rev": false, "text": "We navigate everyday logistics, schedules, and small decisions smoothly without subtle power struggles." },
+{ "dim": "rhythm", "rev": true, "text": "I sometimes feel worn out from having to gently remind my partner about things they agreed to handle." },
+{ "dim": "rhythm", "rev": false, "text": "Our natural daily tempos—sleep, downtime, and pace of life—complement each other comfortably." },
+{ "dim": "rhythm", "rev": true, "text": "Unspoken expectations around home life or roles occasionally settle into quiet resentment." },
+
+{ "dim": "stress", "rev": false, "text": "When the outside world feels heavy, we instinctively turn toward each other as a safe harbor." },
+{ "dim": "stress", "rev": true, "text": "Under heavy pressure, one of us tends to grow sharp or pull away in ways that unintentionally sting." },
+{ "dim": "stress", "rev": false, "text": "We stand kindly and clearly united when setting boundaries with family, friends, or work demands." },
+{ "dim": "stress", "rev": true, "text": "I sometimes feel like outside opinions or obligations take priority over protecting our peace together." },
+{ "dim": "stress", "rev": false, "text": "I know what soothes my partner most when they are overwhelmed—whether it is space, a hug, or a listening ear." },
+{ "dim": "stress", "rev": true, "text": "Navigating personal privacy or boundaries sometimes stirs up quiet doubt between us." },
+{ "dim": "stress", "rev": false, "text": "When unexpected setbacks arrive, we steady each other with calm and constructive care." },
+{ "dim": "stress", "rev": true, "text": "Stress from work, family, or finances frequently spills over and clouds the atmosphere at home." },
+
+{ "dim": "vision", "rev": false, "text": "Our hearts are aligned on the kind of life and values we want to build over the next few years." },
+{ "dim": "vision", "rev": true, "text": "Conversations about money, spending, or financial dreams tend to feel tense or quietly postponed." },
+{ "dim": "vision", "rev": false, "text": "I feel deeply reassured that my partner wants to grow and evolve right beside me." },
+{ "dim": "vision", "rev": true, "text": "A quiet worry occasionally crosses my mind that we might be slowly drifting in different directions." },
+{ "dim": "vision", "rev": false, "text": "We celebrate each other's milestones wholeheartedly and cheer for each other's personal dreams." },
+{ "dim": "vision", "rev": true, "text": "There are one or two major life questions—lifestyle, location, or priorities—where we still feel stuck." },
+{ "dim": "vision", "rev": false, "text": "When I picture our future together, I feel far more warmth and excitement than anxiety." },
+{ "dim": "vision", "rev": true, "text": "In harder moments, I sometimes wonder whether our differences balance us or quietly pull us apart." }
+],
+"dimensions": {
+"safety": {
+"name": "Emotional Safety & Vulnerability",
+"shortName": "Emotional Safety",
+"gentleInsight": "Right now, one or both of you may be editing your feelings slightly to avoid rocking the boat. Usually this doesn't mean a lack of love—it means you care so much about keeping harmony that you hesitate to show the messier parts of your heart.",
+"realLifeExample": "Imagine a quiet Tuesday evening when one of you feels drained and unseen after a hard day. Instead of saying 'I feel a little lonely tonight,' it's easy to stay silent or offer a polite 'I'm fine.' A gentle check-in—asking 'Do you want comfort, advice, or just quiet company?'—instantly removes the guesswork.",
+"scriptAvoid": "You never ask how I'm really doing anymore.",
+"scriptTry": "I'm carrying a lot in my head tonight, and I'd really love ten minutes to just feel close and talk it out with you.",
+"ritual": {
+"title": "The 'Listen or Fix?' Check-In",
+"desc": "Before sharing a heavy day this week, start by gently telling your partner: 'I just need a warm ear right now, no solutions needed.' It takes the pressure off both of you."
+}
+},
+"conflict": {
+"name": "Conflict & Gentle Repair",
+"shortName": "Conflict Repair",
+"gentleInsight": "When disagreements arise, your two nervous systems may move at different speeds—one longing to resolve things immediately to feel safe, the other needing a quiet pause to think clearly. Neither instinct is wrong; they simply need a shared bridge.",
+"realLifeExample": "Picture a Sunday afternoon disagreement over plans that starts small and suddenly feels tense. Instead of pushing through exhaustion or walking away in silence, naming a calm pause—'I love you, I'm getting overwhelmed, let's take 20 minutes and come back with softer voices'—protects the bond.",
+"scriptAvoid": "Why do you always shut down when I'm trying to talk?",
+"scriptTry": "I care about us too much to argue like this. Can we take a short breather and come back to this at 8 o'clock?",
+"ritual": {
+"title": "Create a Soft Pause Signal",
+"desc": "Pick a lighthearted, agreed-upon phrase (like 'Yellow light') that either of you can say when a talk gets heated—promising a 20-minute reset and a gentle return."
+}
+},
+"intimacy": {
+"name": "Intimacy & Personal Space",
+"shortName": "Intimacy & Space",
+"gentleInsight": "Closeness and solitude are both forms of nourishment. When one partner recharges through togetherness and the other through quiet alone time, it's easy to mistake a need for rest as a sign of distance.",
+"realLifeExample": "Think of a Saturday morning when one of you dreams of a slow coffee together while the other craves an hour of uninterrupted quiet. Framing alone time with warmth—'I'm going to recharge for an hour so I can be fully present with you for lunch'—turns space into a gift rather than a wall.",
+"scriptAvoid": "You always want to be alone; it feels like you don't want me around.",
+"scriptTry": "I love when you get your recharge time. Could we also plan a cozy hour just for the two of us this evening?",
+"ritual": {
+"title": "The 15-Minute Unplugged Harbor",
+"desc": "Choose two evenings this week to leave phones in another room for just 15 minutes—share tea, sit close, and talk about anything except chores or work."
+}
+},
+"rhythm": {
+"name": "Daily Rhythm & Shared Load",
+"shortName": "Daily Rhythm",
+"gentleInsight": "Love often gets tested not in grand moments, but in the small logistics of everyday life. When expectations about chores, timing, or planning stay unspoken, quiet fatigue can slowly build beneath the surface.",
+"realLifeExample": "Imagine a busy weeknight where one partner is mentally tracking groceries, bills, and tomorrow's schedule while the other is happily unwinding. Sitting down on Sunday for a calm 10-minute 'Who's carrying what this week?' chat turns invisible resentment into teamwork.",
+"scriptAvoid": "I feel like I have to remind you about everything around here.",
+"scriptTry": "My mental plate feels a bit full this week—could you take full ownership of dinner on Tuesday and Thursday so I can exhale?",
+"ritual": {
+"title": "The Sunday 10-Minute Reset",
+"desc": "Over morning coffee, glance at the week ahead together and trade one task each so both of you feel supported before Monday begins."
+}
+},
+"stress": {
+"name": "Stress Response & Boundaries",
+"shortName": "Stress & Boundaries",
+"gentleInsight": "When outside pressures—work deadlines, family expectations, or fatigue—pile up, it's deeply human to accidentally let that tension spill onto the person closest to us. Building a gentle boundary between 'the world' and 'our home' helps you stay on the same team.",
+"realLifeExample": "Picture coming home after an exhausting workday when a small remark feels ten times sharper than intended. Giving a simple heads-up at the door—'I'm at 15% battery today, it's not about you, I just need a gentle evening'—keeps outside stress from becoming an inside argument.",
+"scriptAvoid": "Why are you taking your bad mood out on me?",
+"scriptTry": "It sounds like today really drained you. I'm on your side—what would feel most supportive for the next hour?",
+"ritual": {
+"title": "The Battery Percentage Check",
+"desc": "When you reunite at the end of the day, share your energy level as a number (e.g., 'I'm at 30%'). It invites instant empathy without needing a long explanation."
+}
+},
+"vision": {
+"name": "Shared Vision & Future Warmth",
+"shortName": "Shared Vision",
+"gentleInsight": "Having slightly different paces or dreams for the future doesn't mean you are on different paths. Often, avoiding big topics like finances or long-term plans comes from a quiet fear of discovering disagreement.",
+"realLifeExample": "Imagine talking about next year's budget or living plans and feeling tension creep in. Turning the topic into a dream-building conversation—starting with 'What does a peaceful, joyful life look like to you three years from now?' before looking at numbers—keeps your hearts aligned.",
+"scriptAvoid": "We never agree on money or where this is going.",
+"scriptTry": "I'd love to dream a little together this weekend about what we both want our next year to feel like—no pressure to decide everything at once.",
+"ritual": {
+"title": "The 'Dream First' Walk",
+"desc": "Take a relaxed 20-minute walk together and each share one thing you're excited to experience together in the next six months."
+}
+}
+},
+"archetypes": {
+"NF-NT": {
+"title": "The Visionary & The Heart",
+"subtitle": "Where sharp insight meets deep emotional intuition—a pairing built for meaningful conversations and rare depth.",
+"chemistry": "You are drawn to each other's minds and possibilities. One of you naturally maps the logic and architecture of life, while the other senses the emotional undercurrents and human meaning. Together, you see far more of the world than either could alone.",
+"ritual": {
+"title": "The Curiosity Exchange",
+"desc": "Once a week, ask each other one open-ended question about an idea, book, or feeling that has been quietly lingering in your mind."
+}
+},
+"NF-NF": {
+"title": "The Soulful Mirrors",
+"subtitle": "Two deeply feeling, imaginative hearts who crave authenticity, poetry, and emotional closeness.",
+"chemistry": "Your connection is rich with empathy and unspoken understanding. You naturally notice the subtle beauty in each other, though you both benefit from gently grounding your big feelings in simple, practical everyday routines.",
+"ritual": {
+"title": "The Grounded Gratitude Note",
+"desc": "Leave one short, specific appreciation note for something practical your partner did this week—blending your natural warmth with everyday life."
+}
+},
+"NT-NT": {
+"title": "The Strategic Minds",
+"subtitle": "An intellectually electric partnership fueled by curiosity, honesty, and mutual respect.",
+"chemistry": "You admire each other's competence and love exploring complex ideas without walking on eggshells. Your sweetest growth edge is remembering that tenderness and reassurance are just as vital as clarity and logic.",
+"ritual": {
+"title": "The No-Debate Appreciation",
+"desc": "Share one thing you genuinely admire about your partner's heart—not just their mind—without analyzing it."
+}
+},
+"NF-SJ": {
+"title": "The Dreamer & The Anchor",
+"subtitle": "A tender balance of imagination and steadiness—where big visions find a safe, dependable home.",
+"chemistry": "One of you brings warmth, possibility, and emotional nuance; the other brings reliability, care through action, and quiet stability. When you honor each other's love language, you build a life that is both soulful and secure.",
+"ritual": {
+"title": "Translate Your Love Languages",
+"desc": "This week, let the Dreamer show love through one practical favor, and let the Anchor offer one unhurried, heartfelt compliment."
+}
+},
+"NF-SP": {
+"title": "The Poet & The Spark",
+"subtitle": "Where heartfelt depth meets vibrant, present-moment joy.",
+"chemistry": "You bring out a beautiful contrast in each other: one invites deeper reflection and emotional meaning, while the other brings lightness, spontaneity, and a reminder to savor life right now.",
+"ritual": {
+"title": "One Planned, One Spontaneous",
+"desc": "Alternate your next two dates: one cozy and thoughtfully planned, the next completely unplanned and led by the moment."
+}
+},
+"NT-SJ": {
+"title": "The Architect & The Steward",
+"subtitle": "A remarkably capable alliance where bold ideas meet dependable execution.",
+"chemistry": "You both value competence, honesty, and follow-through, even if you arrive there differently—one questioning old systems to improve them, the other honoring proven paths that keep life steady.",
+"ritual": {
+"title": "Step Out of Problem-Solving Mode",
+"desc": "Spend one evening this week doing something purely playful together—no optimizing, no planning, just enjoying each other's company."
+}
+},
+"NT-SP": {
+"title": "The Strategist & The Explorer",
+"subtitle": "An independent, adaptable pairing that thrives on freedom, wit, and fresh perspectives.",
+"chemistry": "You respect each other's autonomy and dislike unnecessary drama. Your bond flourishes when you pair your shared love of freedom with intentional, warm moments of emotional closeness.",
+"ritual": {
+"title": "Try Something Brand New",
+"desc": "Pick a new neighborhood, café, or small adventure together this week to spark your shared love of discovery."
+}
+},
+"SJ-SJ": {
+"title": "The Steady Sanctuary",
+"subtitle": "A deeply loyal, grounded partnership built on trust, shared traditions, and quiet devotion.",
+"chemistry": "You create a rare sense of safety and dependability for each other. Your sweetest gift to your relationship is occasionally loosening the schedule to invite a little surprise and playfulness.",
+"ritual": {
+"title": "Break One Tiny Routine",
+"desc": "Do one ordinary thing differently this week—dinner on the living room floor or an impromptu evening drive—just to keep freshness alive."
+}
+},
+"SJ-SP": {
+"title": "The Harbor & The Breeze",
+"subtitle": "A classic balance of grounded reliability and carefree, in-the-moment warmth.",
+"chemistry": "One of you keeps the home fires steady and plans ahead with care; the other brings laughter, flexibility, and a reminder to breathe. Together, you teach each other both security and joy.",
+"ritual": {
+"title": "Meet in the Middle",
+"desc": "Plan a weekend afternoon with a clear start time (for peace of mind) and zero agenda once you arrive (for freedom)."
+}
+},
+"SP-SP": {
+"title": "The Sunlit Companions",
+"subtitle": "A lively, warmhearted bond rooted in shared experiences, laughter, and living fully in the present.",
+"chemistry": "Life with the two of you rarely feels dull. You connect best through doing, exploring, and enjoying the sensory world together—and your bond deepens whenever you pause for a quiet check-in about tomorrow.",
+"ritual": {
+"title": "A Cozy Future Toast",
+"desc": "Over a favorite meal this week, share one small dream you'd love to make real together before the season ends."
+}
+}
+},
+"dichotomies": {
+"EI": {
+"same": {
+"title": "Shared Energy Rhythm (E/I)",
+"text": "You naturally recharge in a similar way, which makes planning weekends and social time feel effortless. Just remember to gently check in so you don't both overbook—or both isolate—at the same time."
+},
+"diff": {
+"title": "Complementary Energy (Extraversion & Introversion)",
+"text": "One of you gathers warmth from lively connection, while the other restores peace in quiet solitude. Treating these needs as complementary—rather than competing—keeps both of you feeling respected."
+}
+},
+"SN": {
+"same": {
+"title": "Shared Way of Seeing the World (S/N)",
+"text": "You speak a remarkably similar everyday language—whether grounded in tangible details or big-picture possibilities. This makes daily communication flow smoothly."
+},
+"diff": {
+"title": "Grounded Presence Meets Big-Picture Vision (S & N)",
+"text": "One of you notices the real, tangible details right in front of you; the other naturally leaps toward future patterns and metaphors. When you slow down to translate for each other, you become an unbeatable team."
+}
+},
+"TF": {
+"same": {
+"title": "Aligned Decision Compass (T/F)",
+"text": "When choices or disagreements arise, you weigh them through a similar lens—making it easier to understand how your partner reached their conclusion."
+},
+"diff": {
+"title": "Clarity Meets Compassion (Thinking & Feeling)",
+"text": "One of you seeks fairness and clear solutions to show care; the other seeks emotional harmony and heartfelt validation. Remember: offering a solution is often a quiet form of love, and asking for warmth is never a weakness."
+}
+},
+"JP": {
+"same": {
+"title": "Matching Pace of Life (J/P)",
+"text": "You share a similar comfort level with structure and spontaneity, which keeps everyday planning and travel refreshingly low-stress."
+},
+"diff": {
+"title": "Structure Meets Flow (Judging & Perceiving)",
+"text": "One of you exhales when plans are settled early; the other feels most alive when options stay open. Agreeing on which moments need a firm plan—and which can stay wonderfully flexible—brings instant peace."
+}
+}
+}
+}
