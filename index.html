@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>The Relationship Blueprint</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+--bg: #F4F4F0;
+--card: #FFFFFF;
+--blue: #2D32FF;
+--red: #FF2E54;
+--lime: #CCFF00;
+--ink: #111111;
+--muted: #4A4A4A;
+--border: 2.5px solid #111111;
+--shadow: 6px 6px 0px #111111;
+--shadow-sm: 4px 4px 0px #111111;
+--radius: 16px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+background-color: var(--bg);
+background-image: radial-gradient(#D8D8D0 1.2px, transparent 1.2px);
+background-size: 20px 20px;
+color: var(--ink);
+line-height: 1.65;
+-webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .display {
+font-family: 'Space Grotesk', sans-serif;
+font-weight: 700;
+letter-spacing: -0.02em;
+}
+
+.container {
+max-width: 740px;
+margin: 0 auto;
+padding: 28px 18px 72px;
+}
+
+.card {
+background: var(--card);
+border: var(--border);
+border-radius: var(--radius);
+padding: 32px 26px;
+box-shadow: var(--shadow);
+margin-bottom: 26px;
+}
+
+.eyebrow {
+display: inline-block;
+background: var(--lime);
+color: var(--ink);
+border: 2px solid var(--ink);
+box-shadow: 3px 3px 0px var(--ink);
+font-family: 'Space Grotesk', sans-serif;
+font-size: 0.76rem;
+text-transform: uppercase;
+letter-spacing: 0.08em;
+font-weight: 700;
+padding: 5px 12px;
+border-radius: 999px;
+margin-bottom: 16px;
+}
+
+h1 { font-size: 2.25rem; line-height: 1.12; color: var(--ink); margin-bottom: 14px; }
+h2 { font-size: 1.65rem; line-height: 1.2; color: var(--ink); margin-bottom: 12px; }
+h3 { font-size: 1.22rem; line-height: 1.3; color: var(--ink); margin-bottom: 8px; }
+p { color: var(--muted); font-size: 0.97rem; margin-bottom: 14px; }
+
+.grid-2 {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 18px;
+margin: 24px 0;
+}
+
+@media (max-width: 580px) {
+.grid-2 { grid-template-columns: 1fr; }
+.card { padding: 24px 18px; }
+h1 { font-size: 1.85rem; }
+}
+
+.partner-box {
+border: var(--border);
+border-radius: 14px;
+padding: 18px;
+box-shadow: var(--shadow-sm);
+}
+.partner-a { background: #EEF0FF; }
+.partner-b { background: #FFF0F3; }
+
+.partner-tag {
+display: inline-block;
+font-family: 'Space Grotesk', sans-serif;
+font-size: 0.72rem;
+font-weight: 700;
+text-transform: uppercase;
+color: #FFF;
+padding: 3px 10px;
+border-radius: 99px;
+border: 2px solid var(--ink);
+margin-bottom: 12px;
+}
+.partner-a .partner-tag { background: var(--blue); }
+.partner-b .partner-tag { background: var(--red); }
+
+label {
+display: block;
+font-size: 0.82rem;
+font-weight: 700;
+color: var(--ink);
+margin-bottom: 6px;
+}
+
+input[type="text"], select {
+width: 100%;
+padding: 11px 13px;
+border: 2px solid var(--ink);
+border-radius: 10px;
+font-size: 0.95rem;
+font-family: inherit;
+font-weight: 600;
+background: #FFF;
+color: var(--ink);
+margin-bottom: 12px;
+outline: none;
+transition: transform 0.12s, box-shadow 0.12s;
+}
+
+input:focus, select:focus {
+box-shadow: 3px 3px 0px var(--ink);
+transform: translate(-1px, -1px);
+}
+
+.btn {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+gap: 8px;
+background: var(--blue);
+color: #FFF;
+border: var(--border);
+box-shadow: var(--shadow-sm);
+border-radius: 12px;
+padding: 15px 24px;
+font-family: 'Space Grotesk', sans-serif;
+font-size: 1rem;
+font-weight: 700;
+cursor: pointer;
+transition: transform 0.1s, box-shadow 0.1s;
+width: 100%;
+}
+
+.btn:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0px var(--ink); }
+.btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0px var(--ink); }
+
+.btn-coral { background: var(--red); color: #FFF; }
+.btn-lime { background: var(--lime); color: var(--ink); }
+
+.btn-row {
+display: flex;
+gap: 14px;
+margin-top: 24px;
+}
+@media (max-width: 520px) { .btn-row { flex-direction: column; } }
+
+/* Quiz UI */
+.progress-wrap { margin-bottom: 24px; }
+.progress-meta {
+display: flex;
+justify-content: space-between;
+align-items: center;
+font-family: 'Space Grotesk', sans-serif;
+font-size: 0.84rem;
+font-weight: 700;
+margin-bottom: 10px;
+}
+.stage-pill {
+background: var(--ink);
+color: var(--lime);
+padding: 4px 10px;
+border-radius: 8px;
+}
+.progress-bar {
+height: 14px;
+background: #FFF;
+border: 2px solid var(--ink);
+border-radius: 99px;
+overflow: hidden;
+}
+.progress-fill {
+height: 100%;
+background: linear-gradient(90deg, var(--blue), var(--red));
+width: 0%;
+transition: width 0.3s ease;
+}
+
+.question-text {
+font-family: 'Space Grotesk', sans-serif;
+font-size: 1.52rem;
+line-height: 1.32;
+color: var(--ink);
+margin: 18px 0 26px;
+min-height: 88px;
+}
+
+.scale-options {
+display: flex;
+flex-direction: column;
+gap: 12px;
+}
+
+.scale-btn {
+text-align: left;
+padding: 14px 18px;
+border-radius: 12px;
+border: 2px solid var(--ink);
+background: #FFF;
+color: var(--ink);
+font-size: 0.96rem;
+font-weight: 600;
+cursor: pointer;
+box-shadow: 3px 3px 0px var(--ink);
+transition: transform 0.1s, box-shadow 0.1s, background 0.15s;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.scale-btn:hover { background: var(--lime); transform: translate(-1px, -1px); box-shadow: 4px 4px 0px var(--ink); }
+.scale-btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0px var(--ink); }
+.scale-btn.selected {
+background: var(--blue);
+color: #FFF;
+}
+
+.nav-row {
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin-top: 22px;
+}
+
+.link-btn {
+background: #FFF;
+border: 2px solid var(--ink);
+border-radius: 8px;
+color: var(--ink);
+font-weight: 700;
+font-size: 0.84rem;
+cursor: pointer;
+padding: 6px 12px;
+}
+.link-btn:hover { background: var(--lime); }
+
+/* Report UI */
+.hidden { display: none !important; }
+
+.hero-badge {
+display: inline-block;
+background: var(--ink);
+color: #FFF;
+padding: 7px 16px;
+border-radius: 99px;
+font-family: 'Space Grotesk', sans-serif;
+font-size: 0.86rem;
+font-weight: 700;
+margin-bottom: 14px;
+}
+
+.score-box {
+display: inline-block;
+background: var(--lime);
+border: var(--border);
+box-shadow: var(--shadow-sm);
+border-radius: 16px;
+padding: 12px 28px;
+margin: 14px 0 6px;
+}
+
+.score-pill {
+font-family: 'Space Grotesk', sans-serif;
+font-size: 3rem;
+color: var(--ink);
+line-height: 1;
+}
+
+.radar-wrap {
+display: flex;
+justify-content: center;
+margin: 20px 0 10px;
+}
+
+.dim-grid {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 12px;
+margin-top: 18px;
+}
+@media (max-width: 520px) { .dim-grid { grid-template-columns: 1fr; } }
+
+.dim-item {
+background: #F9F9F6;
+border: 2px solid var(--ink);
+border-radius: 12px;
+padding: 12px 14px;
+}
+.dim-head {
+display: flex;
+justify-content: space-between;
+font-size: 0.86rem;
+font-weight: 700;
+margin-bottom: 8px;
+}
+.dim-bar {
+height: 8px;
+background: #FFF;
+border: 1.5px solid var(--ink);
+border-radius: 99px;
+overflow: hidden;
+}
+.dim-bar-fill {
+height: 100%;
+background: var(--blue);
+}
+
+.scenario-box {
+background: #F4F5FF;
+border: 2px solid var(--ink);
+box-shadow: 4px 4px 0px var(--blue);
+padding: 16px 18px;
+border-radius: 12px;
+margin: 16px 0;
+}
+.scenario-box strong {
+font-family: 'Space Grotesk', sans-serif;
+color: var(--blue);
+font-size: 0.82rem;
+display: block;
+margin-bottom: 6px;
+text-transform: uppercase;
+letter-spacing: 0.06em;
+}
+
+.script-grid {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 14px;
+margin: 16px 0;
+}
+@media (max-width: 560px) { .script-grid { grid-template-columns: 1fr; } }
+
+.script-card {
+padding: 15px;
+border-radius: 12px;
+border: 2px solid var(--ink);
+font-size: 0.92rem;
+font-weight: 500;
+}
+.script-avoid { background: #FFF0F3; box-shadow: 4px 4px 0px var(--red); }
+.script-try { background: #F4FFE6; box-shadow: 4px 4px 0px var(--ink); }
+.script-label {
+font-family: 'Space Grotesk', sans-serif;
+font-size: 0.74rem;
+font-weight: 700;
+text-transform: uppercase;
+letter-spacing: 0.06em;
+margin-bottom: 6px;
+display: block;
+}
+.script-avoid .script-label { color: var(--red); }
+.script-try .script-label { color: var(--ink); }
+
+.ritual-item {
+display: flex;
+gap: 14px;
+padding: 16px 0;
+border-bottom: 2px dashed #D4D4CE;
+}
+.ritual-item:last-child { border-bottom: none; }
+.ritual-num {
+flex-shrink: 0;
+width: 38px;
+height: 38px;
+background: var(--red);
+color: #FFF;
+border: 2px solid var(--ink);
+border-radius: 10px;
+display: flex;
+align-items: center;
+justify-content: center;
+font-family: 'Space Grotesk', sans-serif;
+font-size: 1.05rem;
+font-weight: 700;
+}
+
+.disclaimer {
+font-size: 0.8rem;
+color: var(--muted);
+text-align: center;
+margin-top: 24px;
+line-height: 1.6;
+}
+
+.fade-in { animation: fadeIn 0.28s ease; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+@media print {
+body { background: #FFF; }
+.no-print { display: none !important; }
+.card { box-shadow: none; break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<!-- Loading -->
+<div id="screen-loading" class="card" style="text-align:center;">
+<p style="margin:0;font-weight:700;">Loading your blueprint...</p>
+</div>
+
+<!-- Setup Screen -->
+<div id="screen-intro" class="card hidden fade-in">
+<span class="eyebrow" id="ui-eyebrow"></span>
+<h1 id="ui-title"></h1>
+<p id="ui-subtitle"></p>
+
+<div class="grid-2">
+<div class="partner-box partner-a">
+<span class="partner-tag">Partner A</span>
+<label id="ui-p1-name-label"></label>
+<input type="text" id="p1-name" placeholder="e.g. Alex" />
+<label id="ui-p1-type-label"></label>
+<select id="p1-type"></select>
+</div>
+<div class="partner-box partner-b">
+<span class="partner-tag">Partner B</span>
+<label id="ui-p2-name-label"></label>
+<input type="text" id="p2-name" placeholder="e.g. Jordan" />
+<label id="ui-p2-type-label"></label>
+<select id="p2-type"></select>
+</div>
+</div>
+
+<button class="btn" id="btn-start"></button>
+</div>
+
+<!-- Quiz Screen -->
+<div id="screen-quiz" class="card hidden fade-in">
+<div class="progress-wrap">
+<div class="progress-meta">
+<span class="stage-pill" id="quiz-stage-label"></span>
+<span id="quiz-count-label"></span>
+</div>
+<div class="progress-bar">
+<div class="progress-fill" id="quiz-progress"></div>
+</div>
+</div>
+
+<div class="question-text" id="quiz-question"></div>
+<div class="scale-options" id="quiz-options"></div>
+
+<div class="nav-row">
+<button class="link-btn" id="btn-prev"></button>
+<span style="font-size:0.8rem;color:var(--muted);font-weight:600;" id="quiz-stage-hint"></span>
+</div>
+</div>
+
+<!-- Report Screen -->
+<div id="screen-report" class="hidden fade-in">
+<div class="card" style="text-align:center;">
+<span class="hero-badge" id="rep-pair-badge"></span>
+<h1 id="rep-archetype-title"></h1>
+<p id="rep-archetype-sub" style="max-width:560px;margin:0 auto 14px;"></p>
+
+<div class="score-box">
+<div style="font-size:0.74rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;" id="rep-score-label"></div>
+<div class="score-pill" id="rep-overall-score"></div>
+</div>
+
+<div class="radar-wrap" id="rep-radar"></div>
+<div class="dim-grid" id="rep-dim-grid"></div>
+</div>
+
+<div class="card">
+<span class="eyebrow" id="rep-chem-eyebrow"></span>
+<h2 id="rep-chem-title"></h2>
+<p id="rep-chem-body"></p>
+<div id="rep-dichotomies"></div>
+</div>
+
+<div class="card">
+<span class="eyebrow" id="rep-care-eyebrow"></span>
+<h2 id="rep-care-title"></h2>
+<p id="rep-care-intro"></p>
+<div id="rep-focus-areas"></div>
+</div>
+
+<div class="card">
+<span class="eyebrow" id="rep-ritual-eyebrow"></span>
+<h2 id="rep-ritual-title"></h2>
+<div id="rep-rituals"></div>
+
+<div class="btn-row no-print">
+<button class="btn" id="btn-print"></button>
+<button class="btn btn-coral" id="btn-share-card"></button>
+</div>
+</div>
+
+<p class="disclaimer" id="rep-disclaimer"></p>
+</div>
+</div>
+
+<canvas id="share-canvas" width="1080" height="1350" class="hidden"></canvas>
+
+<script>
+const MBTI_TYPES = [
+"INTJ","INTP","ENTJ","ENTP",
+"INFJ","INFP","ENFJ","ENFP",
+"ISTJ","ISFJ","ESTJ","ESFJ",
+"ISTP","ISFP","ESTP","ESFP"
+];
+
+let DATA = null;
+let currentIdx = 0;
+let answers = [];
+let state = { p1Name: "", p2Name: "", p1Type: "INFJ", p2Type: "ENTP", dimScores: {}, overall: 0, archetype: null };
+
+async function init() {
+const params = new URLSearchParams(window.location.search);
+const lang = (params.get("lang") || "en").toLowerCase();
+try {
+const res = await fetch(`./${lang}.json`);
+if (!res.ok) throw new Error("Lang file not found");
+DATA = await res.json();
+} catch (e) {
+const fallback = await fetch(`./en.json`);
+DATA = await fallback.json();
+}
+setupIntro();
+}
+
+function setupIntro() {
+document.title = DATA.ui.title;
+document.getElementById("ui-eyebrow").textContent = DATA.ui.eyebrow;
+document.getElementById("ui-title").textContent = DATA.ui.title;
+document.getElementById("ui-subtitle").textContent = DATA.ui.subtitle;
+document.getElementById("ui-p1-name-label").textContent = DATA.ui.p1NameLabel;
+document.getElementById("ui-p1-type-label").textContent = DATA.ui.p1TypeLabel;
+document.getElementById("ui-p2-name-label").textContent = DATA.ui.p2NameLabel;
+document.getElementById("ui-p2-type-label").textContent = DATA.ui.p2TypeLabel;
+document.getElementById("btn-start").textContent = DATA.ui.startBtn;
+
+const s1 = document.getElementById("p1-type");
+const s2 = document.getElementById("p2-type");
+MBTI_TYPES.forEach(t => {
+s1.add(new Option(t, t));
+s2.add(new Option(t, t));
+});
+s1.value = "INFJ";
+s2.value = "ENTP";
+
+document.getElementById("btn-start").onclick = () => {
+state.p1Name = document.getElementById("p1-name").value.trim() || DATA.ui.defaultP1;
+state.p2Name = document.getElementById("p2-name").value.trim() || DATA.ui.defaultP2;
+state.p1Type = s1.value;
+state.p2Type = s2.value;
+answers = new Array(DATA.questions.length).fill(null);
+currentIdx = 0;
+document.getElementById("screen-intro").classList.add("hidden");
+document.getElementById("screen-quiz").classList.remove("hidden");
+renderQuestion();
+};
+
+document.getElementById("btn-prev").textContent = DATA.ui.prevBtn;
+document.getElementById("btn-prev").onclick = () => {
+if (currentIdx > 0) { currentIdx--; renderQuestion(); }
+};
+
+document.getElementById("screen-loading").classList.add("hidden");
+document.getElementById("screen-intro").classList.remove("hidden");
+}
+
+function renderQuestion() {
+const q = DATA.questions[currentIdx];
+const total = DATA.questions.length;
+const stageObj = DATA.dimensions[q.dim];
+const stageNum = Object.keys(DATA.dimensions).indexOf(q.dim) + 1;
+
+document.getElementById("quiz-stage-label").textContent = `${DATA.ui.stagePrefix} ${stageNum}/6 · ${stageObj.shortName}`;
+document.getElementById("quiz-count-label").textContent = `${currentIdx + 1} / ${total}`;
+document.getElementById("quiz-progress").style.width = `${((currentIdx + 1) / total) * 100}%`;
+document.getElementById("quiz-question").textContent = q.text;
+document.getElementById("quiz-stage-hint").textContent = DATA.ui.tapHint;
+document.getElementById("btn-prev").style.visibility = currentIdx === 0 ? "hidden" : "visible";
+
+const wrap = document.getElementById("quiz-options");
+wrap.innerHTML = "";
+DATA.ui.scale.forEach((label, idx) => {
+const val = idx + 1;
+const btn = document.createElement("button");
+btn.className = "scale-btn" + (answers[currentIdx] === val ? " selected" : "");
+btn.innerHTML = `<span>${label}</span>`;
+btn.onclick = () => {
+answers[currentIdx] = val;
+if (currentIdx < total - 1) {
+currentIdx++;
+renderQuestion();
+} else {
+buildReport();
+}
+};
+wrap.appendChild(btn);
+});
+}
+
+function getTemperament(type) {
+if (type[1] === "N" && type[2] === "T") return "NT";
+if (type[1] === "N" && type[2] === "F") return "NF";
+if (type[1] === "S" && type[3] === "J") return "SJ";
+return "SP";
+}
+
+function buildReport() {
+const dimTotals = {};
+const dimCounts = {};
+Object.keys(DATA.dimensions).forEach(k => { dimTotals[k] = 0; dimCounts[k] = 0; });
+
+DATA.questions.forEach((q, i) => {
+const raw = answers[i] || 3;
+const score = q.rev ? (6 - raw) : raw;
+dimTotals[q.dim] += score;
+dimCounts[q.dim] += 1;
+});
+
+const dimScores = {};
+let sumPct = 0;
+const keys = Object.keys(DATA.dimensions);
+keys.forEach(k => {
+const max = dimCounts[k] * 5;
+const min = dimCounts[k] * 1;
+const pct = Math.round(((dimTotals[k] - min) / (max - min)) * 100);
+dimScores[k] = pct;
+sumPct += pct;
+});
+state.dimScores = dimScores;
+state.overall = Math.round(sumPct / keys.length);
+
+const t1 = getTemperament(state.p1Type);
+const t2 = getTemperament(state.p2Type);
+const pairKey = [t1, t2].sort().join("-");
+state.archetype = DATA.archetypes[pairKey] || DATA.archetypes["NF-NT"];
+
+document.getElementById("rep-pair-badge").textContent = `${state.p1Name} (${state.p1Type}) × ${state.p2Name} (${state.p2Type})`;
+document.getElementById("rep-archetype-title").textContent = state.archetype.title;
+document.getElementById("rep-archetype-sub").textContent = state.archetype.subtitle;
+document.getElementById("rep-score-label").textContent = DATA.ui.overallScoreLabel;
+document.getElementById("rep-overall-score").textContent = `${state.overall}%`;
+
+document.getElementById("rep-radar").innerHTML = createRadarSVG(keys, dimScores);
+const grid = document.getElementById("rep-dim-grid");
+grid.innerHTML = "";
+keys.forEach((k, idx) => {
+const barColor = idx % 2 === 0 ? "var(--blue)" : "var(--red)";
+grid.innerHTML += `
+<div class="dim-item">
+<div class="dim-head">
+<span>${DATA.dimensions[k].shortName}</span>
+<span style="color:${barColor}">${dimScores[k]}%</span>
+</div>
+<div class="dim-bar"><div class="dim-bar-fill" style="width:${dimScores[k]}%;background:${barColor};"></div></div>
+</div>`;
+});
+
+document.getElementById("rep-chem-eyebrow").textContent = DATA.ui.chemEyebrow;
+document.getElementById("rep-chem-title").textContent = DATA.ui.chemTitle;
+document.getElementById("rep-chem-body").textContent = state.archetype.chemistry;
+
+const dichWrap = document.getElementById("rep-dichotomies");
+dichWrap.innerHTML = "";
+const axes = ["EI", "SN", "TF", "JP"];
+axes.forEach((axis, idx) => {
+const same = state.p1Type[idx] === state.p2Type[idx];
+const info = DATA.dichotomies[axis][same ? "same" : "diff"];
+dichWrap.innerHTML += `
+<div class="scenario-box">
+<strong>${info.title}</strong>
+<p style="margin:0;color:var(--ink);">${info.text}</p>
+</div>`;
+});
+
+const sortedDims = [...keys].sort((a, b) => dimScores[a] - dimScores[b]);
+const focusKeys = sortedDims.slice(0, 2);
+
+document.getElementById("rep-care-eyebrow").textContent = DATA.ui.careEyebrow;
+document.getElementById("rep-care-title").textContent = DATA.ui.careTitle;
+document.getElementById("rep-care-intro").textContent = DATA.ui.careIntro;
+
+const focusWrap = document.getElementById("rep-focus-areas");
+focusWrap.innerHTML = "";
+focusKeys.forEach(k => {
+const d = DATA.dimensions[k];
+focusWrap.innerHTML += `
+<div style="margin-top:26px;padding-top:22px;border-top:2px dashed #D4D4CE;">
+<h3>${d.name} <span style="background:var(--red);color:#FFF;padding:2px 8px;border-radius:6px;font-size:0.85rem;margin-left:6px;">${dimScores[k]}%</span></h3>
+<p>${d.gentleInsight}</p>
+<div class="scenario-box">
+<strong>${DATA.ui.exampleLabel}</strong>
+<p style="margin:0;color:var(--ink);">${d.realLifeExample}</p>
+</div>
+<div class="script-grid">
+<div class="script-card script-avoid">
+<span class="script-label">${DATA.ui.avoidLabel}</span>
+“${d.scriptAvoid}”
+</div>
+<div class="script-card script-try">
+<span class="script-label">${DATA.ui.tryLabel}</span>
+“${d.scriptTry}”
+</div>
+</div>
+</div>`;
+});
+
+document.getElementById("rep-ritual-eyebrow").textContent = DATA.ui.ritualEyebrow;
+document.getElementById("rep-ritual-title").textContent = DATA.ui.ritualTitle;
+const rWrap = document.getElementById("rep-rituals");
+rWrap.innerHTML = "";
+const rituals = [
+DATA.dimensions[focusKeys[0]].ritual,
+DATA.dimensions[focusKeys[1]].ritual,
+state.archetype.ritual
+];
+rituals.forEach((r, idx) => {
+rWrap.innerHTML += `
+<div class="ritual-item">
+<div class="ritual-num">0${idx + 1}</div>
+<div>
+<h3 style="font-size:1.12rem;margin-bottom:4px;">${r.title}</h3>
+<p style="margin:0;">${r.desc}</p>
+</div>
+</div>`;
+});
+
+document.getElementById("btn-print").textContent = DATA.ui.printBtn;
+document.getElementById("btn-print").onclick = () => window.print();
+document.getElementById("btn-share-card").textContent = DATA.ui.shareBtn;
+document.getElementById("btn-share-card").onclick = downloadShareCard;
+document.getElementById("rep-disclaimer").textContent = DATA.ui.disclaimer;
+
+document.getElementById("screen-quiz").classList.add("hidden");
+document.getElementById("screen-report").classList.remove("hidden");
+window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function createRadarSVG(keys, scores) {
+const size = 320, cx = 160, cy = 160, r = 98;
+let grids = "", axes = "", labels = "", points = [];
+[0.25, 0.5, 0.75, 1].forEach(level => {
+const pts = keys.map((_, i) => {
+const ang = (Math.PI * 2 * i) / keys.length - Math.PI / 2;
+return `${cx + r * level * Math.cos(ang)},${cy + r * level * Math.sin(ang)}`;
+}).join(" ");
+grids += `<polygon points="${pts}" fill="none" stroke="#111111" stroke-opacity="0.2" stroke-width="1.5"/>`;
+});
+
+keys.forEach((k, i) => {
+const ang = (Math.PI * 2 * i) / keys.length - Math.PI / 2;
+const x2 = cx + r * Math.cos(ang), y2 = cy + r * Math.sin(ang);
+axes += `<line x1="${cx}" y1="${cy}" x2="${x2}" y2="${y2}" stroke="#111111" stroke-opacity="0.2" stroke-width="1.5"/>`;
+
+const lx = cx + (r + 30) * Math.cos(ang), ly = cy + (r + 22) * Math.sin(ang);
+labels += `<text x="${lx}" y="${ly}" text-anchor="middle" dominant-baseline="middle" font-size="11" font-weight="700" fill="#111111" font-family="Space Grotesk, sans-serif">${DATA.dimensions[k].shortName}</text>`;
+
+const val = Math.max(scores[k], 10) / 100;
+points.push(`${cx + r * val * Math.cos(ang)},${cy + r * val * Math.sin(ang)}`);
+});
+
+return `<svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}">
+<defs>
+<linearGradient id="neoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#2D32FF" stop-opacity="0.32"/>
+<stop offset="100%" stop-color="#FF2E54" stop-opacity="0.32"/>
+</linearGradient>
+</defs>
+${grids}${axes}
+<polygon points="${points.join(" ")}" fill="url(#neoGrad)" stroke="#111111" stroke-width="2.5"/>
+${labels}
+</svg>`;
+}
+
+function downloadShareCard() {
+const c = document.getElementById("share-canvas");
+const ctx = c.getContext("2d");
+
+// Background
+ctx.fillStyle = "#F4F4F0";
+ctx.fillRect(0, 0, c.width, c.height);
+
+// Outer Neo-Pop Card with hard shadow
+ctx.fillStyle = "#111111";
+ctx.fillRect(76, 76, c.width - 132, c.height - 132);
+ctx.fillStyle = "#FFFFFF";
+ctx.fillRect(60, 60, c.width - 132, c.height - 132);
+ctx.strokeStyle = "#111111";
+ctx.lineWidth = 6;
+ctx.strokeRect(60, 60, c.width - 132, c.height - 132);
+
+// Lime Pill Header
+ctx.fillStyle = "#CCFF00";
+ctx.fillRect(210, 120, 660, 64);
+ctx.strokeRect(210, 120, 660, 64);
+ctx.fillStyle = "#111111";
+ctx.font = "700 26px sans-serif";
+ctx.textAlign = "center";
+ctx.fillText(DATA.ui.eyebrow.toUpperCase(), c.width / 2, 162);
+
+// Pair
+ctx.fillStyle = "#2D32FF";
+ctx.font = "700 42px sans-serif";
+ctx.fillText(`${state.p1Name} (${state.p1Type}) × ${state.p2Name} (${state.p2Type})`, c.width / 2, 275);
+
+// Archetype
+ctx.fillStyle = "#111111";
+ctx.font = "700 64px sans-serif";
+ctx.fillText(state.archetype.title, c.width / 2, 375);
+
+// Score Box
+ctx.fillStyle = "#111111";
+ctx.fillRect(352, 442, 390, 210);
+ctx.fillStyle = "#CCFF00";
+ctx.fillRect(340, 430, 390, 210);
+ctx.strokeRect(340, 430, 390, 210);
+
+ctx.fillStyle = "#111111";
+ctx.font = "700 26px sans-serif";
+ctx.fillText(DATA.ui.overallScoreLabel.toUpperCase(), c.width / 2, 485);
+ctx.font = "700 116px sans-serif";
+ctx.fillText(`${state.overall}%`, c.width / 2, 605);
+
+// Dimensions
+const keys = Object.keys(DATA.dimensions);
+let y = 740;
+ctx.textAlign = "left";
+keys.forEach((k, idx) => {
+ctx.fillStyle = "#111111";
+ctx.font = "700 30px sans-serif";
+ctx.fillText(DATA.dimensions[k].shortName, 140, y);
+
+ctx.textAlign = "right";
+ctx.fillStyle = idx % 2 === 0 ? "#2D32FF" : "#FF2E54";
+ctx.fillText(`${state.dimScores[k]}%`, 940, y);
+ctx.textAlign = "left";
+y += 82;
+});
+
+const link = document.createElement("a");
+link.download = `relationship-blueprint-${state.p1Type}-${state.p2Type}.png`;
+link.href = c.toDataURL("image/png");
+link.click();
+}
+
+init();
+</script>
+</body>
+</html>
