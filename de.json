@@ -1,1 +1,301 @@
+{
+"ui": {
+"eyebrow": "Der 16-Archetypen Beziehungs-Blueprint",
+"title": "Ein sanfter Spiegel für euch beide",
+"subtitle": "Gebt eure Persönlichkeitstypen ein und reflektiert gemeinsam 48 einfühlsame Aussagen. Ihr erhaltet ein warmes, persönliches Porträt eurer Chemie, eurer verborgenen Spannungspunkte und alltäglicher Worte, die euch näherbringen.",
+"p1NameLabel": "Partner A — Vorname",
+"p1TypeLabel": "Partner A — 16-Typen-Profil",
+"p2NameLabel": "Partner B — Vorname",
+"p2TypeLabel": "Partner B — 16-Typen-Profil",
+"defaultP1": "Partner A",
+"defaultP2": "Partner B",
+"startBtn": "Eure 48-Fragen-Reflexion starten",
+"stagePrefix": "Kapitel",
+"tapHint": "Wählt das aus, was sich gerade am stimmigsten anfühlt",
+"prevBtn": "← Zurück",
+"scale": [
+"Trifft selten auf uns zu",
+"Trifft gelegentlich zu",
+"Irgendwo dazwischen",
+"Trifft oft auf uns zu",
+"Trifft voll und ganz auf uns zu"
+],
+"overallScoreLabel": "Aktueller Harmonie-Index",
+"chemEyebrow": "Euer natürlicher Rhythmus",
+"chemTitle": "Wie eure zwei Welten aufeinandertreffen",
+"careEyebrow": "Wo eure Verbindung sanfte Fürsorge einlädt",
+"careTitle": "Zwei sensible Punkte, die ihr gemeinsam pflegen könnt",
+"careIntro": "Jede dauerhafte Beziehung hat Stellen, an denen zwei unterschiedliche Nervensysteme aneinanderstoßen. Basierend auf eurer Reflexion sind diese beiden Bereiche keine Makel – sie sind einfach die Orte, an denen ein wenig extra Zärtlichkeit den größten Unterschied macht.",
+"exampleLabel": "Ein Moment aus dem Alltag",
+"avoidLabel": "Was oft Spannung erzeugt",
+"tryLabel": "Eine sanftere Art, es zu sagen",
+"ritualEyebrow": "Kleine Impulse, bleibende Wärme",
+"ritualTitle": "Drei sanfte Rituale für diese Woche",
+"printBtn": "Kompletten Blueprint speichern / drucken (PDF)",
+"shareBtn": "Teilbare Karte herunterladen",
+"disclaimer": "Dieser Blueprint ist als warmer Begleiter für Selbstreflexion und Kommunikation für Paare gedacht. Er ersetzt keine approbierte psychologische Beratung oder Paartherapie."
+},
+"questions": [
+{ "dim": "safety", "rev": false, "text": "Wenn ich eine leise Angst oder Unsicherheit teile, begegnet man mir mit Wärme statt mit Bewertung." },
+{ "dim": "safety", "rev": false, "text": "Wenn mich etwas schmerzt, hält mein Gegenüber kurz inne, um bei meinen Gefühlen zu bleiben, statt das Problem sofort lösen zu wollen." },
+{ "dim": "safety", "rev": true, "text": "Ich schlucke meine ehrlichen Gedanken manchmal herunter, um den Frieden zu wahren oder niemanden zu enttäuschen." },
+{ "dim": "safety", "rev": false, "text": "Wir können behutsam über verletzliche Themen sprechen, ohne dass einer von uns sofort Mauern hochzieht." },
+{ "dim": "safety", "rev": true, "text": "Es gibt Momente, in denen ich mich leise allein fühle, selbst wenn wir im selben Raum sitzen." },
+{ "dim": "safety", "rev": false, "text": "Mein Gegenüber bemerkt feine Veränderungen in meiner Stimmung und fragt mit echtem Interesse nach." },
+{ "dim": "safety", "rev": true, "text": "Wenn ich etwas anspreche, das mir sehr am Herzen liegt, habe ich gelegentlich das Gefühl, meine Gefühle werden abgetan." },
+{ "dim": "safety", "rev": true, "text": "Bei bestimmten sensiblen Themen ertappe ich mich dabei, meine Worte abzuwägen, als würde ich auf rohen Eiern gehen." },
 
+{ "dim": "conflict", "rev": false, "text": "Selbst wenn Frustration in unseren Stimmen liegt, schützen wir einander vor harten Vorwürfen oder alten Rechnungen." },
+{ "dim": "conflict", "rev": true, "text": "Wenn die Spannung steigt, zieht sich einer von uns eher ins Schweigen zurück, während der andere dringend alles sofort klären will." },
+{ "dim": "conflict", "rev": false, "text": "Nach einer schwierigen Phase finden wir zu einer aufrichtigen Entschuldigung und Wärme zurück, ohne dass Stolz im Weg steht." },
+{ "dim": "conflict", "rev": true, "text": "Kleine Missverständnisse zwischen uns schaukeln sich manchmal hoch und werden zu viel größeren Stürmen." },
+{ "dim": "conflict", "rev": false, "text": "Die meisten unserer Meinungsverschiedenheiten führen dazu, dass wir einander etwas besser verstehen – nicht nur erschöpft sind." },
+{ "dim": "conflict", "rev": true, "text": "Wir haben ein oder zwei vertraute Streitthemen, die immer wieder im Kreis laufen, ohne wirklich zu heilen." },
+{ "dim": "conflict", "rev": false, "text": "Wenn ein Gespräch hitzig wird, schafft es meist einer von uns, das Tempo herauszunehmen, bevor Worte zu tief verletzen." },
+{ "dim": "conflict", "rev": true, "text": "Nach einem Streit bleibt oft noch tagelang eine kühle Distanz oder leise Spannung zwischen uns hängen." },
+
+{ "dim": "intimacy", "rev": false, "text": "Wir haben eine stimmige Balance zwischen gemeinsamer Nähe und eigenem Freiraum zum Durchatmen gefunden." },
+{ "dim": "intimacy", "rev": true, "text": "Wenn einer von uns um ruhige Zeit für sich bittet, fragt sich der andere manchmal, ob er gerade weggestoßen wird." },
+{ "dim": "intimacy", "rev": false, "text": "Ich fühle mich von meinem Gegenüber wirklich wertgeschätzt, begehrt und körperlich nah." },
+{ "dim": "intimacy", "rev": true, "text": "Unsere unterschiedlichen Bedürfnisse nach Gesellschaft versus gemütlicher Zeit zu Hause sorgen manchmal leise für Reibung." },
+{ "dim": "intimacy", "rev": false, "text": "Wir schaffen uns bewusst ungestörte Zeit nur für uns beide, statt nur neben Bildschirmen und Alltagspflichten herzuleben." },
+{ "dim": "intimacy", "rev": true, "text": "Manchmal fühlt sich einer von uns leicht eingeengt, während der andere sich leise nach mehr Nähe sehnt." },
+{ "dim": "intimacy", "rev": false, "text": "Kleine Gesten im Alltag – eine kurze Berührung, eine liebe Nachricht, ein warmer Blick – fließen bei uns noch ganz natürlich." },
+{ "dim": "intimacy", "rev": true, "text": "Gelegentlich habe ich das Gefühl, dass ich den Großteil der Mühe trage, um Romantik und Funken lebendig zu halten." },
+
+{ "dim": "rhythm", "rev": false, "text": "Der unsichtbare Mental Load und die alltäglichen Aufgaben fühlen sich zwischen uns fair und achtsam verteilt an." },
+{ "dim": "rhythm", "rev": true, "text": "Unsere gegensätzlichen Stile – klare Planung versus spontanes Treibenlassen – lösen oft vermeidbaren Stress aus." },
+{ "dim": "rhythm", "rev": false, "text": "Wenn einer von uns vom Alltag überfordert ist, springt der andere ganz selbstverständlich ein, um die Last zu erleichtern." },
+{ "dim": "rhythm", "rev": true, "text": "Die leise Reibung täglicher Gewohnheiten – wie Haushalt oder Routinen erledigt werden sollten – baut manchmal Spannung auf." },
+{ "dim": "rhythm", "rev": false, "text": "Wir meistern alltägliche Organisation, Termine und kleine Entscheidungen reibungslos ohne subtile Machtkämpfe." },
+{ "dim": "rhythm", "rev": true, "text": "Ich fühle mich manchmal erschöpft davon, immer wieder freundlich an Dinge erinnern zu müssen, die eigentlich abgesprochen waren." },
+{ "dim": "rhythm", "rev": false, "text": "Unser natürlicher Tagesrhythmus – Schlaf, Erholung und Lebenstempo – ergänzt sich angenehm." },
+{ "dim": "rhythm", "rev": true, "text": "Unausgesprochene Erwartungen an das Zusammenleben oder unsere Rollen verwandeln sich gelegentlich in leisen Groll." },
+
+{ "dim": "stress", "rev": false, "text": "Wenn sich die Welt da draußen schwer anfühlt, wenden wir uns instinktiv einander als sicherem Hafen zu." },
+{ "dim": "stress", "rev": true, "text": "Unter großem Druck wird einer von uns manchmal schroff oder zieht sich auf eine Weise zurück, die ungewollt verletzt." },
+{ "dim": "stress", "rev": false, "text": "Wir stehen freundlich und klar vereint zusammen, wenn es darum geht, Grenzen gegenüber Familie, Freunden oder dem Job zu setzen." },
+{ "dim": "stress", "rev": true, "text": "Manchmal habe ich das Gefühl, dass Meinungen oder Verpflichtungen von außen Vorrang vor unserem gemeinsamen Frieden haben." },
+{ "dim": "stress", "rev": false, "text": "Ich weiß, was mein Gegenüber bei Überforderung am meisten beruhigt – ob Raum, eine Umarmung oder ein offenes Ohr." },
+{ "dim": "stress", "rev": true, "text": "Der Umgang mit persönlicher Privatsphäre oder Grenzen weckt manchmal leise Zweifel zwischen uns." },
+{ "dim": "stress", "rev": false, "text": "Wenn unerwartete Rückschläge kommen, geben wir einander mit Ruhe und konstruktiver Fürsorge Halt." },
+{ "dim": "stress", "rev": true, "text": "Stress aus Arbeit, Familie oder Finanzen schwappt häufig über und trübt die Atmosphäre zu Hause." },
+
+{ "dim": "vision", "rev": false, "text": "Unsere Herzen sind im Einklang darüber, welches Leben und welche Werte wir in den nächsten Jahren aufbauen möchten." },
+{ "dim": "vision", "rev": true, "text": "Gespräche über Geld, Ausgaben oder finanzielle Ziele fühlen sich oft angespannt an oder werden still vertagt." },
+{ "dim": "vision", "rev": false, "text": "Ich spüre die tiefe Sicherheit, dass mein Gegenüber direkt an meiner Seite wachsen und sich weiterentwickeln möchte." },
+{ "dim": "vision", "rev": true, "text": "Gelegentlich streift mich die leise Sorge, dass wir uns langsam in unterschiedliche Richtungen entwickeln könnten." },
+{ "dim": "vision", "rev": false, "text": "Wir feiern die Meilensteine des anderen von ganzem Herzen und feuern uns gegenseitig bei persönlichen Träumen an." },
+{ "dim": "vision", "rev": true, "text": "Es gibt ein oder zwei große Lebensfragen – Lebensstil, Wohnort oder Prioritäten –, bei denen wir noch feststecken." },
+{ "dim": "vision", "rev": false, "text": "Wenn ich mir unsere gemeinsame Zukunft ausmale, spüre ich weit mehr Wärme und Vorfreude als Angst." },
+{ "dim": "vision", "rev": true, "text": "In schwierigeren Momenten frage ich mich manchmal, ob unsere Unterschiede uns ausgleichen oder leise auseinanderziehen." }
+],
+"dimensions": {
+"safety": {
+"name": "Emotionale Sicherheit & Verletzlichkeit",
+"shortName": "Emotionale Sicherheit",
+"gentleInsight": "Gerade jetzt könnte es sein, dass einer von euch – oder ihr beide – eure Gefühle ein wenig filtert, um keine Unruhe zu stiften. Meist bedeutet das keinen Mangel an Liebe, sondern dass euch die Harmonie so wichtig ist, dass ihr zögert, die unordentlicheren Seiten eures Herzens zu zeigen.",
+"realLifeExample": "Stellt euch einen ruhigen Dienstagabend vor, an dem einer von euch nach einem harten Tag ausgelaugt und ungesehen ist. Statt zu sagen ‚Ich fühle mich heute Abend ein wenig einsam‘, ist es leicht zu schweigen oder höflich ‚Alles gut‘ zu sagen. Eine sanfte Frage – ‚Brauchst du gerade Trost, einen Rat oder einfach ruhige Gesellschaft?‘ – nimmt sofort das Rätselraten heraus.",
+"scriptAvoid": "Du fragst mich überhaupt nicht mehr, wie es mir wirklich geht.",
+"scriptTry": "Ich trage heute Abend viel im Kopf mit mir herum und würde mich sehr über zehn Minuten freuen, um dir einfach nah zu sein und darüber zu sprechen.",
+"ritual": {
+"title": "Der ‚Zuhören oder Lösen?‘-Check-in",
+"desc": "Bevor ihr diese Woche von einem schweren Tag erzählt, sagt eurem Gegenüber sanft vorab: ‚Ich brauche gerade einfach ein offenes Ohr, noch keine Lösung.‘ Das nimmt den Druck von euch beiden."
+}
+},
+"conflict": {
+"name": "Konflikt & Sanfte Reparatur",
+"shortName": "Konflikt-Reparatur",
+"gentleInsight": "Wenn Meinungsverschiedenheiten aufkommen, bewegen sich eure beiden Nervensysteme vielleicht in unterschiedlichem Tempo – der eine sehnt sich nach sofortiger Klärung, um sich sicher zu fühlen, der andere braucht eine ruhige Pause, um klar zu denken. Keiner dieser Impulse ist falsch; sie brauchen nur eine gemeinsame Brücke.",
+"realLifeExample": "Stellt euch eine kleine Meinungsverschiedenheit am Sonntagnachmittag über Pläne vor, die plötzlich angespannt wird. Statt erschöpft weiterzustreiten oder schweigend wegzugehen, schützt eine ruhige Pause eure Verbindung: ‚Ich liebe dich, ich merke, es wird mir gerade zu viel – lass uns 20 Minuten durchatmen und dann mit weicherer Stimme weiterreden.‘",
+"scriptAvoid": "Warum machst du immer dicht, wenn ich mit dir reden will?",
+"scriptTry": "Wir sind mir zu wichtig, um so zu streiten. Können wir kurz durchatmen und um 20 Uhr in Ruhe weiterreden?",
+"ritual": {
+"title": "Ein sanftes Pausen-Signal vereinbaren",
+"desc": "Wählt ein leichtes, gemeinsam vereinbartes Codewort (z. B. ‚Gelbe Ampel‘), das jeder von euch sagen darf, wenn ein Gespräch hitzig wird – verbunden mit dem Versprechen, nach 20 Minuten ruhig zurückzukehren."
+}
+},
+"intimacy": {
+"name": "Nähe & Persönlicher Freiraum",
+"shortName": "Nähe & Freiraum",
+"gentleInsight": "Nähe und Alleinsein sind beide Formen von Nahrung. Wenn ein Partner durch Zweisamkeit auftankt und der andere durch ruhige Zeit für sich, verwechselt man ein Bedürfnis nach Erholung leicht mit emotionaler Distanz.",
+"realLifeExample": "Denkt an einen Samstagmorgen, an dem einer von euch von einem gemütlichen Kaffee zu zweit träumt, während der andere sich nach einer Stunde ungestörter Ruhe sehnt. Zeit für sich warm zu rahmen – ‚Ich tanke eine Stunde auf, damit ich beim Mittagessen wieder ganz bei dir bin‘ – verwandelt Freiraum in ein Geschenk statt in eine Mauer.",
+"scriptAvoid": "Du willst immer nur allein sein – es fühlt sich an, als wolltest du mich nicht um dich haben.",
+"scriptTry": "Ich gönne dir deine Zeit zum Auftanken total. Wollen wir heute Abend zusätzlich eine gemütliche Stunde nur für uns beide einplanen?",
+"ritual": {
+"title": "Der 15-Minuten-Hafen ohne Handy",
+"desc": "Wählt diese Woche zwei Abende, an denen die Handys für 15 Minuten im anderen Raum bleiben – trinkt gemeinsam Tee, sitzt nah beieinander und sprecht über alles außer Haushalt oder Arbeit."
+}
+},
+"rhythm": {
+"name": "Alltagsrhythmus & Geteilte Last",
+"shortName": "Alltagsrhythmus",
+"gentleInsight": "Liebe wird oft nicht in großen Momenten auf die Probe gestellt, sondern in der kleinen Logistik des Alltags. Wenn Erwartungen an Haushalt, Zeitplanung oder Organisation unausgesprochen bleiben, kann sich unter der Oberfläche leise Erschöpfung ansammeln.",
+"realLifeExample": "Stellt euch einen vollen Werktagabend vor, an dem ein Partner im Kopf Einkäufe, Rechnungen und den Plan für morgen jongliert, während der andere entspannt abschaltet. Ein ruhiges 10-Minuten-Gespräch am Sonntag – ‚Wer trägt diese Woche was?‘ – verwandelt unsichtbaren Groll in echtes Teamwork.",
+"scriptAvoid": "Ich habe das Gefühl, ich muss dich hier an absolut alles erinnern.",
+"scriptTry": "Mein Kopf ist diese Woche ziemlich voll – könntest du am Dienstag und Donnerstag komplett das Abendessen übernehmen, damit ich kurz durchatmen kann?",
+"ritual": {
+"title": "Der 10-Minuten-Sonntags-Reset",
+"desc": "Werft beim Morgenkaffee gemeinsam einen kurzen Blick auf die kommende Woche und tauscht eine Aufgabe miteinander, damit sich beide schon vor Montag unterstützt fühlen."
+}
+},
+"stress": {
+"name": "Stressreaktion & Grenzen",
+"shortName": "Stress & Grenzen",
+"gentleInsight": "Wenn äußerer Druck – Deadlines, familiäre Erwartungen oder Müdigkeit – sich stapelt, ist es zutiefst menschlich, diese Spannung versehentlich an der Person auszulassen, die uns am nächsten steht. Eine sanfte Grenze zwischen ‚der Welt da draußen‘ und ‚unserem Zuhause‘ hilft euch, im selben Team zu bleiben.",
+"realLifeExample": "Stellt euch vor, ihr kommt nach einem erschöpfenden Arbeitstag nach Hause und eine kleine Bemerkung wirkt zehnmal schärfer als gemeint. Eine einfache Vorwarnung an der Tür – ‚Mein Akku ist heute bei 15 %, es hat nichts mit dir zu tun, ich brauche nur einen ruhigen Abend‘ – verhindert, dass äußerer Stress zu einem inneren Streit wird.",
+"scriptAvoid": "Warum lässt du deine schlechte Laune immer an mir aus?",
+"scriptTry": "Es klingt, als hätte dich der Tag heute richtig ausgesaugt. Ich bin auf deiner Seite – was würde dir in der nächsten Stunde am meisten guttun?",
+"ritual": {
+"title": "Der Akku-Prozent-Check",
+"desc": "Wenn ihr euch am Ende des Tages wiederseht, teilt euer Energielevel als Zahl (z. B. ‚Ich bin bei 30 %‘). Das weckt sofortiges Mitgefühl, ganz ohne lange Erklärungen."
+}
+},
+"vision": {
+"name": "Gemeinsame Vision & Zukunftswärme",
+"shortName": "Gemeinsame Vision",
+"gentleInsight": "Ein leicht unterschiedliches Tempo oder verschiedene Träume für die Zukunft bedeuten nicht, dass ihr auf getrennten Wegen seid. Oft entsteht das Vermeiden großer Themen wie Finanzen oder Langzeitpläne aus der leisen Angst, Uneinigkeit zu entdecken.",
+"realLifeExample": "Stellt euch vor, ihr sprecht über das Budget oder Wohnpläne für nächstes Jahr und merkt, wie Spannung aufkommt. Das Thema in ein Traum-Gespräch zu verwandeln – beginnend mit ‚Wie fühlt sich ein friedliches, schönes Leben für dich in drei Jahren an?‘, bevor es um Zahlen geht – hält eure Herzen auf einer Linie.",
+"scriptAvoid": "Wir sind uns bei Geld und unserer Zukunft einfach nie einig.",
+"scriptTry": "Ich hätte Lust, dieses Wochenende ein bisschen gemeinsam zu träumen, wie sich unser nächstes Jahr anfühlen soll – ganz ohne Druck, sofort alles zu entscheiden.",
+"ritual": {
+"title": "Der ‚Erst träumen‘-Spaziergang",
+"desc": "Macht einen entspannten 20-minütigen Spaziergang und teilt jeweils eine Sache, auf die ihr euch in den nächsten sechs Monaten gemeinsam besonders freut."
+}
+}
+},
+"archetypes": {
+"NF-NT": {
+"title": "Der Visionär & Das Herz",
+"subtitle": "Wo scharfer Verstand auf tiefe emotionale Intuition trifft – eine Verbindung für bedeutungsvolle Gespräche und seltene Tiefe.",
+"chemistry": "Ihr fühlt euch vom Geist und den Möglichkeiten des anderen angezogen. Einer von euch entwirft ganz natürlich die Logik und Architektur des Lebens, während der andere die emotionalen Untertöne und den menschlichen Sinn spürt. Gemeinsam seht ihr weit mehr von der Welt als jeder für sich allein.",
+"ritual": {
+"title": "Der Neugier-Austausch",
+"desc": "Stellt einander einmal pro Woche eine offene Frage zu einer Idee, einem Buch oder einem Gefühl, das euch gerade leise beschäftigt."
+}
+},
+"NF-NF": {
+"title": "Die Seelenspiegel",
+"subtitle": "Zwei tief fühlende, fantasievolle Herzen, die sich nach Echtheit, Poesie und emotionaler Nähe sehnen.",
+"chemistry": "Eure Verbindung ist reich an Empathie und unausgesprochenem Verstehen. Ihr nehmt ganz natürlich die leise Schönheit im anderen wahr – und profitiert beide davon, eure großen Gefühle sanft in einfachen, praktischen Alltagsroutinen zu erden.",
+"ritual": {
+"title": "Die geerdete Dankbarkeitsnotiz",
+"desc": "Hinterlasst eine kurze, konkrete Wertschätzungsnotiz für etwas Praktisches, das euer Gegenüber diese Woche getan hat – so verbindet ihr eure natürliche Wärme mit dem Alltag."
+}
+},
+"NT-NT": {
+"title": "Die strategischen Köpfe",
+"subtitle": "Eine intellektuell elektrisierende Partnerschaft, angetrieben von Neugier, Ehrlichkeit und gegenseitigem Respekt.",
+"chemistry": "Ihr bewundert die Kompetenz des anderen und liebt es, komplexe Ideen ohne Samthandschuhe zu erkunden. Euer schönstes Wachstumspotenzial liegt darin, daran zu denken, dass Zärtlichkeit und Bestätigung genauso lebenswichtig sind wie Klarheit und Logik.",
+"ritual": {
+"title": "Wertschätzung ohne Debatte",
+"desc": "Teilt eine Sache, die ihr am Herzen eures Gegenübers – nicht nur am Verstand – ehrlich bewundert, ohne sie zu analysieren."
+}
+},
+"NF-SJ": {
+"title": "Der Träumer & Der Anker",
+"subtitle": "Eine zarte Balance aus Fantasie und Beständigkeit – wo große Visionen ein sicheres, verlässliches Zuhause finden.",
+"chemistry": "Einer von euch bringt Wärme, Möglichkeiten und emotionale Nuancen ein; der andere Verlässlichkeit, Fürsorge durch Taten und ruhige Stabilität. Wenn ihr die Liebessprache des anderen ehrt, baut ihr ein Leben, das zugleich beseelt und sicher ist.",
+"ritual": {
+"title": "Eure Liebessprachen übersetzen",
+"desc": "Diese Woche zeigt der Träumer Liebe durch einen praktischen Gefallen, und der Anker schenkt ein ungestörtes, von Herzen kommendes Kompliment."
+}
+},
+"NF-SP": {
+"title": "Der Poet & Der Funke",
+"subtitle": "Wo tiefempfundene Bedeutung auf lebendige Freude im Hier und Jetzt trifft.",
+"chemistry": "Ihr bringt einen wunderschönen Kontrast ineinander zum Vorschein: Einer lädt zu tieferer Reflexion und emotionalem Sinn ein, während der andere Leichtigkeit, Spontaneität und die Erinnerung mitbringt, das Leben genau jetzt zu genießen.",
+"ritual": {
+"title": "Einmal geplant, einmal spontan",
+"desc": "Wechselt eure nächsten beiden Dates ab: eines gemütlich und liebevoll geplant, das nächste völlig ungeplant und ganz vom Moment geleitet."
+}
+},
+"NT-SJ": {
+"title": "Der Architekt & Der Bewahrer",
+"subtitle": "Eine bemerkenswert starke Allianz, in der mutige Ideen auf verlässliche Umsetzung treffen.",
+"chemistry": "Ihr schätzt beide Kompetenz, Ehrlichkeit und Konsequenz, auch wenn ihr auf unterschiedlichen Wegen dorthin gelangt – der eine hinterfragt alte Systeme, um sie zu verbessern, der andere ehrt bewährte Pfade, die das Leben stabil halten.",
+"ritual": {
+"title": "Aus dem Problemlöse-Modus aussteigen",
+"desc": "Verbringt diese Woche einen Abend mit etwas rein Spielerischem – kein Optimieren, kein Planen, einfach die Gesellschaft des anderen genießen."
+}
+},
+"NT-SP": {
+"title": "Der Stratege & Der Entdecker",
+"subtitle": "Ein unabhängiges, anpassungsfähiges Duo, das von Freiheit, Witz und frischen Perspektiven lebt.",
+"chemistry": "Ihr respektiert die Autonomie des anderen und mögt kein unnötiges Drama. Eure Bindung blüht auf, wenn ihr eure gemeinsame Freiheitsliebe mit bewussten, warmen Momenten emotionaler Nähe verbindet.",
+"ritual": {
+"title": "Etwas völlig Neues ausprobieren",
+"desc": "Sucht euch diese Woche ein neues Viertel, ein Café oder ein kleines Abenteuer aus, um eure gemeinsame Entdeckerfreude zu wecken."
+}
+},
+"SJ-SJ": {
+"title": "Der beständige Zufluchtsort",
+"subtitle": "Eine zutiefst loyale, geerdete Partnerschaft auf dem Fundament von Vertrauen, gemeinsamen Traditionen und stiller Hingabe.",
+"chemistry": "Ihr schenkt einander ein seltenes Gefühl von Sicherheit und Verlässlichkeit. Euer schönstes Geschenk an eure Beziehung ist es, den Zeitplan gelegentlich zu lockern, um ein wenig Überraschung und Verspieltheit einzuladen.",
+"ritual": {
+"title": "Eine kleine Routine durchbrechen",
+"desc": "Macht diese Woche eine alltägliche Sache bewusst anders – Abendessen auf dem Wohnzimmerboden oder eine spontane Abendfahrt – einfach für frischen Wind."
+}
+},
+"SJ-SP": {
+"title": "Der Hafen & Die Brise",
+"subtitle": "Eine klassische Balance aus geerdeter Verlässlichkeit und unbeschwerter Wärme im Augenblick.",
+"chemistry": "Einer von euch hält das Zuhause stabil und plant vorausschauend mit Fürsorge; der andere bringt Lachen, Flexibilität und die Erinnerung ans Durchatmen. Gemeinsam lehrt ihr einander sowohl Geborgenheit als auch Lebensfreude.",
+"ritual": {
+"title": "In der Mitte treffen",
+"desc": "Plant einen Wochenendnachmittag mit einer klaren Startzeit (für innere Ruhe) und null festem Programm, sobald ihr dort seid (für Freiheit)."
+}
+},
+"SP-SP": {
+"title": "Die sonnigen Gefährten",
+"subtitle": "Eine lebendige, warmherzige Verbindung voller gemeinsamer Erlebnisse, Lachen und präsenter Lebensfreude.",
+"chemistry": "Das Leben zu zweit wird bei euch selten langweilig. Ihr verbindet euch am stärksten durch gemeinsames Tun, Entdecken und sinnliches Erleben – und eure Bindung vertieft sich immer dann, wenn ihr kurz für einen ruhigen Blick auf morgen innehaltet.",
+"ritual": {
+"title": "Ein gemütlicher Zukunfts-Toast",
+"desc": "Teilt diese Woche bei einem Lieblingsessen jeweils einen kleinen Traum, den ihr noch vor Ende der Jahreszeit gemeinsam wahr machen möchtet."
+}
+}
+},
+"dichotomies": {
+"EI": {
+"same": {
+"title": "Gemeinsamer Energie-Rhythmus (E/I)",
+"text": "Ihr tankt auf ähnliche Weise neue Energie, was Wochenend- und Freizeitplanung mühelos macht. Denkt nur daran, sanft einzuchecken, damit ihr euch nicht beide gleichzeitig verplant – oder beide gleichzeitig zurückzieht."
+},
+"diff": {
+"title": "Sich ergänzende Energie (Extraversion & Introversion)",
+"text": "Einer von euch schöpft Wärme aus lebendiger Gesellschaft, während der andere in stiller Ruhe Frieden findet. Diese Bedürfnisse als Ergänzung statt als Konkurrenz zu sehen, lässt euch beide respektiert fühlen."
+}
+},
+"SN": {
+"same": {
+"title": "Gemeinsame Weltsicht (S/N)",
+"text": "Ihr sprecht eine bemerkenswert ähnliche Alltagssprache – ob geerdet in greifbaren Details oder offen für große Möglichkeiten. Das lässt eure tägliche Kommunikation angenehm fließen."
+},
+"diff": {
+"title": "Geerdete Präsenz trifft Weitblick (S & N)",
+"text": "Einer von euch bemerkt die realen, greifbaren Details direkt vor sich; der andere springt ganz natürlich zu Zukunftsmustern und Metaphern. Wenn ihr kurz innehalten und füreinander übersetzen könnt, seid ihr ein unschlagbares Team."
+}
+},
+"TF": {
+"same": {
+"title": "Ähnlicher Entscheidungskompass (T/F)",
+"text": "Wenn Entscheidungen oder Meinungsverschiedenheiten anstehen, wägt ihr sie durch eine ähnliche Linse ab – das macht es leichter nachzuvollziehen, wie der andere zu seinem Schluss gekommen ist."
+},
+"diff": {
+"title": "Klarheit trifft Mitgefühl (Denken & Fühlen)",
+"text": "Einer von euch sucht Fairness und klare Lösungen, um Fürsorge zu zeigen; der andere sucht emotionale Harmonie und herzliche Bestätigung. Denkt daran: Eine Lösung anzubieten ist oft eine stille Form von Liebe, und um Wärme zu bitten ist niemals eine Schwäche."
+}
+},
+"JP": {
+"same": {
+"title": "Passendes Lebenstempo (J/P)",
+"text": "Ihr teilt ein ähnliches Wohlfühlmaß bei Struktur und Spontaneität, was Alltagsplanung und Reisen angenehm entspannt hält."
+},
+"diff": {
+"title": "Struktur trifft Flow (Urteilen & Wahrnehmen)",
+"text": "Einer von euch atmet auf, wenn Pläne früh feststehen; der andere fühlt sich am lebendigsten, wenn Optionen offenbleiben. Zu vereinbaren, welche Momente einen festen Plan brauchen – und welche wunderbar flexibel bleiben dürfen – bringt sofortigen Frieden."
+}
+}
+}
+}
