@@ -1876,7 +1876,14 @@
       });
 
       diffs.sort((a, b) => b.weight - a.weight);
-      const top3 = diffs.slice(0, 3);
+      const top3 = [];
+      const seenDims = new Set();
+      diffs.forEach(d => {
+        if (top3.length < 3 && !seenDims.has(d.dim)) { top3.push(d); seenDims.add(d.dim); }
+      });
+      diffs.forEach(d => {
+        if (top3.length < 3 && !top3.includes(d)) top3.push(d);
+      });
 
       if (top3.length === 0) {
         return `
@@ -1886,18 +1893,62 @@
         `;
       }
 
+      const DIM_DIVERGENCE_GUIDES = {
+        'Emotional Safety & Trust': (st, cm, tSt, tCm) => ({
+          why: `${cm} feels relatively safe and steady in this area, while ${st} is bracing for tension or holding back honest feelings. When one partner feels secure and the other feels guarded, small moments of tone or disappointment land much harder on ${st} than ${cm} realizes.`,
+          actSt: `Name one recent moment where you held back or felt guarded—focus on your own feeling ("I got nervous bringing this up") rather than accusing ${cm} of bad intent.`,
+          actCm: `Thank ${st} for telling you instead of defending your track record. Ask: "What helps you feel safest when you need to tell me something hard?"`,
+          script: `“I realized we experience emotional safety differently right now—while things feel steady on the surface, I’ve been feeling guarded when sensitive topics come up. I don’t think you’re trying to hurt me, and I’d love for us to figure out how to make those talks feel safer for both of us.”`
+        }),
+        'Conflict & Repair Speed': (st, cm, tSt, tCm) => ({
+          why: `${cm} feels like disagreements blow over quickly enough, whereas ${st} is still feeling the sting, silence, or unresolved loop long after the argument ends. Different nervous systems recover at completely different speeds.`,
+          actSt: `Tell ${cm} clearly what "closed and repaired" actually looks like for you (e.g., a 2-minute check-in or owning one specific part) instead of waiting for them to guess.`,
+          actCm: `Avoid assuming that quiet means everything is fine. Offer a brief warmth check-in within 2 hours of a tense moment so ${st} isn’t left wondering where you stand.`,
+          script: `“I noticed that after we disagree, we recover at really different speeds. Even when things go quiet, I’m still feeling unsettled until we actually close the loop. Could we try a quick 2-minute check-in once we’ve both cooled down?”`
+        }),
+        'Communication & Translation': (st, cm, tSt, tCm) => ({
+          why: `${cm} experiences your day-to-day communication as reasonably clear, while ${st} often feels misread, unheard, or stuck between venting and getting lectured. The gap usually comes from mismatched listening styles, not lack of care.`,
+          actSt: `Before sharing a stressful story or request, tell ${cm} upfront: "I just need you to listen for two minutes right now" or "I’d love your advice on this."`,
+          actCm: `Pause before fixing or clarifying facts—reflect back one sentence of what ${st} is feeling first so they know their perspective actually landed.`,
+          script: `“I think we’ve been missing each other’s signals in everyday talks—sometimes I feel unheard even when you’re trying to help. Next time one of us is stressed, can we ask right away: do you want empathy right now, or solutions?”`
+        }),
+        'Daily Rhythm & Mental Load': (st, cm, tSt, tCm) => ({
+          why: `${cm} sees daily routines and responsibilities as fairly balanced, while ${st} is quietly carrying the invisible mental clipboard of noticing, remembering, and managing tasks. Invisible labor is genuinely hard to see when you aren’t the one holding the list.`,
+          actSt: `Write down the 3 recurring tasks that drain you most and ask ${cm} to take 100% end-to-end ownership of two of them—without micromanaging how they do it.`,
+          actCm: `Step past "just tell me what to do" and pick 2 weekly domains (such as dinners, groceries, or bills) to notice, plan, and finish completely on your own.`,
+          script: `“I noticed we rated our daily workload very differently. What’s been wearing me down isn’t just the chores themselves—it’s holding the mental list for both of us. Could we pick two weekly areas that you own completely from start to finish?”`
+        }),
+        'Intimacy & Emotional Bids': (st, cm, tSt, tCm) => ({
+          why: `${cm} feels comfortable with your current level of closeness, while ${st} is quietly feeling the roommate drift—missing playful warmth, presence, and small daily bids being met.`,
+          actSt: `Ask warmly for a specific pocket of connection ("I miss you—can we take a 20-minute phone-free walk tonight?") instead of pulling away and hoping ${cm} notices.`,
+          actCm: `Treat ${st}’s small comments, jokes, and check-ins as bids for closeness—pause for 15 seconds and meet them with full eye contact before returning to your screen.`,
+          script: `“I love our life together, and lately I’ve been missing that easy, playful closeness between us—even when we’re in the same room. Could we protect two 20-minute phone-free pockets this week just to hang out and catch up?”`
+        }),
+        'Shared Future & Boundaries': (st, cm, tSt, tCm) => ({
+          why: `${cm} feels relaxed about your shared direction and outside boundaries, while ${st} is carrying quiet anxiety about an avoided big-picture topic or feeling unprotected around extended family.`,
+          actSt: `Pick ONE postponed topic or boundary and invite ${cm} to a low-pressure 25-minute walk to share hopes and fears—without demanding a final decision on the spot.`,
+          actCm: `Reassure ${st} that you are on the same team first, and agree privately on one clear "United Front" boundary before the next family gathering or major decision.`,
+          script: `“Because I’m really invested in our future together, there’s one topic I’ve been carrying quietly that I don’t want to keep kicking down the road. We don’t have to solve it all tonight—could we take a 25-minute walk this weekend just to hear each other out?”`
+        })
+      };
+
       const cardsHTML = top3.map((d, n) => {
-        const moreStrained = d.s1 < d.s2 ? p1 : p2;
-        const moreComfortable = d.s1 < d.s2 ? p2 : p1;
+        const p1Strained = d.s1 < d.s2;
+        const moreStrained = p1Strained ? p1 : p2;
+        const moreComfortable = p1Strained ? p2 : p1;
+        const tSt = p1Strained ? d.t1 : d.t2;
+        const tCm = p1Strained ? d.t2 : d.t1;
+        const guideFn = DIM_DIVERGENCE_GUIDES[d.dim] || DIM_DIVERGENCE_GUIDES['Communication & Translation'];
+        const g = guideFn(moreStrained, moreComfortable, tSt, tCm);
         return `
           <div class="turn-box" style="margin-top:12px;">
             <div style="font-size:0.74rem;font-weight:800;text-transform:uppercase;color:var(--primary);">Divergence #${n + 1} · ${d.dim}</div>
             <div style="font-weight:800;font-size:0.94rem;color:var(--text);">“${d.prompt}”</div>
             <div class="turn-item"><strong>${p1}’s Actual Answer</strong>${d.t1}</div>
             <div class="turn-item"><strong>${p2}’s Actual Answer</strong>${d.t2}</div>
-            <div class="turn-item"><strong>Why You Experience This Moment Differently</strong>${moreComfortable} experiences this area as relatively workable, while ${moreStrained} is carrying noticeably more unspoken friction or effort. Two people in the exact same room can walk away with opposite realities when invisible stress isn’t named out loud.</div>
-            <div class="turn-item"><strong>Action for ${p1} &amp; ${p2}</strong>• <b>${moreStrained}:</b> Share one concrete recent example of how this moment felt without assuming bad intent.<br>• <b>${moreComfortable}:</b> Listen for 2 minutes without defending your intent—ask "What would make this feel fairer or safer for you?"</div>
-            <div class="turn-item"><strong>2-Person Conversation Script</strong><em>“I noticed we saw [this moment] totally differently—I experienced it as [X], and I’d really love to understand how it landed for you without either of us getting defensive.”</em></div>
+            <div class="turn-item"><strong>Why You Experience This Moment Differently</strong>${g.why}</div>
+            <div class="turn-item"><strong>Action for ${moreStrained} &amp; ${moreComfortable}</strong>• <b>${moreStrained}:</b> ${g.actSt}<br>• <b>${moreComfortable}:</b> ${g.actCm}</div>
+            <div class="turn-item"><strong>Ready-to-Use 2-Person Conversation Script</strong><em>${g.script}</em></div>
           </div>
         `;
       }).join('');
@@ -2187,10 +2238,17 @@
         const gaps = DIM_ORDER.map((d, i) => ({ dim: d, diff: Math.abs(r1.dimScores[i] - r2.dimScores[i]), s1: r1.dimScores[i], s2: r2.dimScores[i] })).sort((a, b) => b.diff - a.diff);
         const topGap = gaps[0];
         gapBox.classList.remove('hidden');
-        gapBox.innerHTML = `
-          <strong style="font-size:0.8rem;text-transform:uppercase;color:var(--primary);display:block;margin-bottom:4px;">👥 The Perception Gap (Dual-Partner Discovery)</strong>
-          <p style="font-size:0.88rem;color:var(--text);margin:0;">Your widest perception gap is in <strong>${topGap.dim}</strong>: ${appState.p1Name} rated it <strong>${topGap.s1}%</strong> while ${appState.p2Name} rated it <strong>${topGap.s2}%</strong> (${topGap.diff}-point gap). When one partner feels comfortable while the other feels strained, naming that gap openly is often the fastest breakthrough.</p>
-        `;
+        if (topGap.diff < 10) {
+          gapBox.innerHTML = `
+            <strong style="font-size:0.8rem;text-transform:uppercase;color:var(--primary);display:block;margin-bottom:4px;">👥 Shared Reality Check (Dual-Partner Discovery)</strong>
+            <p style="font-size:0.88rem;color:var(--text);margin:0;"><strong>Aligned Perceptions:</strong> ${appState.p1Name} and ${appState.p2Name} rated all six relationship dimensions within ${topGap.diff} points of each other. You are seeing the relationship through a very similar lens—meaning you don’t have a hidden perception blind spot to untangle first.</p>
+          `;
+        } else {
+          gapBox.innerHTML = `
+            <strong style="font-size:0.8rem;text-transform:uppercase;color:var(--primary);display:block;margin-bottom:4px;">👥 The Perception Gap (Dual-Partner Discovery)</strong>
+            <p style="font-size:0.88rem;color:var(--text);margin:0;">Your widest perception gap is in <strong>${topGap.dim}</strong>: ${appState.p1Name} rated it <strong>${topGap.s1}%</strong> while ${appState.p2Name} rated it <strong>${topGap.s2}%</strong> (${topGap.diff}-point gap). When one partner feels comfortable while the other feels strained, naming that gap openly is often the fastest breakthrough.</p>
+          `;
+        }
       } else {
         gapBox.classList.add('hidden');
       }
@@ -2236,9 +2294,16 @@
         return;
       }
 
-      // Sort dimensions dynamically to pick real strengths & priorities
+      // Sort dimensions dynamically to pick real strengths (>=60%) vs relative starting anchors
       const ranked = DIM_ORDER.map((d, i) => ({ dim: d, short: DIM_SHORT[d], score: dimScores[i] })).sort((a, b) => b.score - a.score);
-      const top3 = ranked.slice(0, 3);
+      const genuineStrengths = ranked.filter(x => x.score >= 60).slice(0, 3);
+      const strengthsTitle = genuineStrengths.length > 0
+        ? `✓ ${genuineStrengths.length === 1 ? '1 Strength' : genuineStrengths.length + ' Strengths'} to Protect`
+        : '🌱 Relative Strengths to Build On';
+      const strengthsList = genuineStrengths.length > 0 ? genuineStrengths : ranked.slice(0, 2);
+      const strengthsNote = genuineStrengths.length === 0
+        ? '<p style="font-size:0.78rem;color:var(--muted);margin-bottom:6px;">All six areas need support right now—these are your two highest starting anchors to build momentum from:</p>'
+        : '';
       const low2 = ranked.slice(-2).reverse();
 
       const LOOPS = {
@@ -2491,11 +2556,10 @@
           </div>
           <div class="glance-grid">
             <div class="g-card">
-              <h5>✓ 3 Strengths to Protect</h5>
+              <h5>${strengthsTitle}</h5>
+              ${strengthsNote}
               <ul>
-                <li><strong>${top3[0].dim} (${top3[0].score}%)</strong></li>
-                <li><strong>${top3[1].dim} (${top3[1].score}%)</strong></li>
-                <li><strong>${top3[2].dim} (${top3[2].score}%)</strong></li>
+                ${strengthsList.map(s => `<li><strong>${s.dim} (${s.score}%)</strong></li>`).join('')}
               </ul>
             </div>
             <div class="g-card">
